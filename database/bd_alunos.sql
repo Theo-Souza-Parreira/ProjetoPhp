@@ -1,7 +1,5 @@
-CREATE DATABASE IF NOT EXISTS bd_alunos
-  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE bd_alunos;
-
+-- Selecione primeiro o banco criado no painel da hospedagem.
+-- No InfinityFree, use o nome completo fornecido pelo painel (com prefixo).
 CREATE TABLE IF NOT EXISTS usuarios (
   codigo INT UNSIGNED NOT NULL AUTO_INCREMENT,
   nome VARCHAR(120) NOT NULL,
