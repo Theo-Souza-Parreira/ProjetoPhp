@@ -1,4 +1,4 @@
-# Portal do Aluno
+# Portal do Aluno (https://theos.nfy.fyi)
 
 Aplicação acadêmica em PHP e MySQL para cadastro, autenticação e gerenciamento de alunos.
 
